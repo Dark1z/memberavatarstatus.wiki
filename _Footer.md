@@ -1,1 +1,1 @@
-# MemberAvatarStatus
+# Member Avatar & Status [MAS]
