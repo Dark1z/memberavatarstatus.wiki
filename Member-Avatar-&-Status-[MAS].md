@@ -1,4 +1,4 @@
-# Welcome to the MemberAvatarStatus wiki!
+# Welcome to the Member Avatar & Status [MAS] wiki!
 
 ***
 
