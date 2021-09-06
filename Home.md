@@ -2,5 +2,5 @@
 
 ***
 
-Refer to : [README.md](https://github.com/dark-1/memberavatarstatus/blob/master/README.md)
+Refer to : [README.md](https://github.com/Dark1z/memberavatarstatus/blob/master/README.md)
 
