@@ -17,11 +17,11 @@ at `./ext/dark1/memberavatarstatus/styles/all/template/event/` .
 ```
     3. Save it & it's Done , you may have to purge the cache.   
    
-1. For displaying my pulsating Online/Offline Status in Member Profile of the Post in Topic `./viewtopic.php?f=7&p={Post-ID}#p{Post-ID}` ,
+2. For displaying my pulsating Online/Offline Status in Member Profile of the Post in Topic `./viewtopic.php?f=7&p={Post-ID}#p{Post-ID}` ,
 next to the colored Username, then do the following :   
    1. Make this file `viewtopic_body_post_author_after.html`   
 at `./ext/dark1/memberavatarstatus/styles/all/template/event/` .   
-   1. Copy this code into the file :   
+   2. Copy this code into the file :   
 ```twig
 {% if MAS_ONLINE %}
 	<div style="display: inline;">
@@ -32,13 +32,13 @@ at `./ext/dark1/memberavatarstatus/styles/all/template/event/` .
 	</div>
 {% endif %}
 ```
-    1. Save it & it's Done , you may have to purge the cache.   
+    3. Save it & it's Done , you may have to purge the cache.   
    
-1. For displaying my pulsating Online/Offline Status in Member Profile of the Private Message in UCP `./ucp.php?i=pm&p={PM-ID}` ,   
+3. For displaying my pulsating Online/Offline Status in Member Profile of the Private Message in UCP `./ucp.php?i=pm&p={PM-ID}` ,   
 below to the colored Username, then do the following :   
     1. Make this file `ucp_pm_viewmessage_rank_before.html`   
 at `./ext/dark1/memberavatarstatus/styles/all/template/event/` .   
-    1. Copy this code into the file :   
+    2. Copy this code into the file :   
 ```twig
 {% if MAS_ONLINE %}
 	<dd class="profile-posts">
@@ -52,7 +52,7 @@ at `./ext/dark1/memberavatarstatus/styles/all/template/event/` .
 	</dd>
 {% endif %}
 ```
-    1. Save it & it's Done , you may have to purge the cache.   
+    3. Save it & it's Done , you may have to purge the cache.   
    
    
 Best Regards. :+1:   
