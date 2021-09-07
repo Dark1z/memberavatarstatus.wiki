@@ -16,7 +16,7 @@ next to the colored Username, then do the following :
 > {% endif %}
 > ```
 >3. Save it & it's Done , you may have to purge the cache.   
-2. For displaying my pulsating Online/Offline Status in Member Profile of the Post in Topic `./viewtopic.php?f=7&p={Post-ID}#p{Post-ID}` ,
+2. For displaying my pulsating Online/Offline Status in Member Profile of the Post in Topic `./viewtopic.php?f=7&p={Post-ID}#p{Post-ID}` ,   
 next to the colored Username, then do the following :   
 >1. Make this file `viewtopic_body_post_author_after.html`   
 > at `./ext/dark1/memberavatarstatus/styles/all/template/event/` .   
